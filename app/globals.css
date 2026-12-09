@@ -352,3 +352,35 @@ html{overflow-x:clip}
 .form-load-error a{text-decoration:underline;text-underline-offset:3px}
 .form-submit:disabled{cursor:wait;opacity:.65;transform:none;box-shadow:none}
 .form-error[data-formrun-show-if-error].formrun-system-show{display:block}
+/* Contact completion page. */
+.thanks-page{padding:28px 0 85px;min-height:calc(100svh - 195px);background:linear-gradient(180deg,#fffaf0 0%,#fff 85%);isolation:isolate;overflow:hidden}
+.thanks-page .breadcrumb{margin-bottom:32px}
+.thanks-card{width:min(800px,100%);margin-inline:auto;padding:45px 42px 32px;border:1.5px solid var(--ink);border-radius:30px;background:white;box-shadow:7px 7px 0 var(--yellow);text-align:center;position:relative}
+.thanks-icon{width:100px;height:100px;border-radius:50%;background:var(--cream);position:relative;display:flex;align-items:center;justify-content:center;margin:0 auto 22px}
+.thanks-icon>svg{width:60px;height:60px;fill:white}
+.thanks-icon>span{position:absolute;right:-2px;bottom:2px;width:32px;height:32px;border:2px solid var(--ink);border-radius:50%;background:var(--yellow);display:flex;align-items:center;justify-content:center}
+.thanks-icon>span>svg{width:19px;height:19px}
+.thanks-card .eyebrow{margin-bottom:17px}
+.thanks-card h1{font-size:32px;line-height:1.6;letter-spacing:0}
+.thanks-lead{margin-top:20px;font-size:16px;line-height:2}
+.thanks-hours{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px 18px;background:var(--cream);border-radius:12px;padding:15px 18px;margin:25px auto 16px;max-width:500px;font-size:14px}
+.thanks-hours>p{font-size:12px;font-weight:700;color:#675b38}
+.thanks-hours strong{font-size:16px}
+.thanks-hours>span{font-size:12px;color:#675b38}
+.thanks-note{font-size:12px;line-height:2;color:#68655d}
+.thanks-home{margin-top:28px;min-width:245px}
+.thanks-contact{border-top:1px solid var(--border);padding-top:21px;margin-top:30px}
+.thanks-contact>p{font-size:12px;color:#68655d}
+.thanks-contact>div{display:flex;justify-content:center;gap:25px;flex-wrap:wrap;margin-top:10px}
+.thanks-contact a{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
+.thanks-contact a:hover{text-decoration:underline;text-underline-offset:4px}
+.thanks-stars{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.thanks-star{position:absolute}
+.thanks-star.one{left:8%;top:110px;transform:rotate(-12deg)}
+.thanks-star.two{right:5%;top:170px;transform:rotate(18deg)}
+.thanks-star.three{left:-20px;bottom:25px;transform:rotate(-14deg)}
+.thanks-star.four{right:9%;bottom:85px;transform:rotate(15deg)}
+@media(max-width:850px){.thanks-star.one{left:-10px;top:35px}.thanks-star.two{right:-15px;top:22px;width:30px;height:30px}.thanks-star.four{right:-15px;bottom:-48px}.thanks-star.three{left:-20px;bottom:-45px;width:75px;height:75px}.thanks-card{padding:36px 30px 28px}.thanks-card h1{font-size:27px}}
+@media(max-width:560px){.thanks-page{padding:20px 0 65px}.thanks-page .breadcrumb{gap:9px;margin-bottom:30px!important}.thanks-card{padding:32px 19px 25px;border-radius:22px;box-shadow:5px 5px 0 var(--yellow)}.thanks-card h1{font-size:23px}.thanks-icon{width:80px;height:80px;margin-bottom:20px}.thanks-icon>svg{width:48px;height:48px}.thanks-icon>span{width:29px;height:29px}.thanks-lead{font-size:13px;margin-top:18px;line-height:2}.thanks-hours{padding:13px 10px;gap:5px 10px;margin-top:20px}.thanks-hours>p{flex-basis:100%}.thanks-hours strong{font-size:15px}.thanks-note{font-size:11px}.thanks-note br{display:none}.thanks-home{font-size:13px;min-width:0;width:100%;margin-top:24px}.thanks-contact{margin-top:25px;padding-top:20px}.thanks-contact>p{font-size:11px}.thanks-contact>div{flex-direction:column;align-items:center;gap:10px;margin-top:14px}.thanks-contact a{font-size:13px}}
+.thanks-icon>img{width:60px;height:60px;object-fit:contain}
+@media(max-width:560px){.thanks-icon>img{width:48px;height:48px}}
