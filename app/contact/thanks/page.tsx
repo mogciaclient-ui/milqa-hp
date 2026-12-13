@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import { Check, Mail, Phone } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -10,6 +11,9 @@ export const metadata: Metadata = {
 
 export default function ContactThanksPage() {
   return <main id="main" className="thanks-page">
+    <Script id="meta-pixel-lead" strategy="afterInteractive">
+      {`if (typeof window.fbq === 'function') { window.fbq('track', 'Lead'); }`}
+    </Script>
     <div className="container">
       <p className="breadcrumb"><Link href="/">ホーム</Link><span>/</span><Link href="/contact">お問い合わせ</Link><span>/</span>送信完了</p>
       <div className="thanks-stars" aria-hidden="true">
